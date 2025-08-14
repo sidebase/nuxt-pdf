@@ -28,22 +28,22 @@
     "lint": "eslint ."
   },
   "dependencies": {
-    "@nuxt/devtools-kit": "^1.0.8",
-    "@nuxt/kit": "^3.10.1",
+    "@nuxt/devtools-kit": "^1.7.0",
+    "@nuxt/kit": "^3.18.1",
     "defu": "^6.1.4",
-    "h3": "^1.10.1",
-    "jspdf": "^2.5.1",
+    "h3": "^1.15.4",
+    "jspdf": "^3.0.1",
     "pdfkit": "^0.14.0"
   },
   "devDependencies": {
     "@nuxt/devtools": "latest",
-    "@nuxt/devtools-ui-kit": "^1.0.8",
+    "@nuxt/devtools-ui-kit": "^1.7.0",
     "@nuxt/eslint-config": "^0.2.0",
     "@nuxt/module-builder": "^0.5.5",
-    "@nuxt/schema": "^3.10.1",
-    "@types/node": "^20.11.16",
-    "@types/pdfkit": "^0.13.4",
-    "eslint": "^8.56.0",
-    "nuxt": "^3.10.1"
+    "@nuxt/schema": "^3.18.1",
+    "@types/node": "^20.19.10",
+    "@types/pdfkit": "^0.13.9",
+    "eslint": "^8.57.1",
+    "nuxt": "^3.18.1"
   }
 }
